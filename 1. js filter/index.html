@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Eligibility Check</h1>
+
+    <input type="text" id="name" placeholder="enter your name">
+    <br>
+    <input type="number" id="age" placeholder="enter your age">
+    <br>
+    <button onclick="data()">Submit</button>
+
+
+    <script>
+
+        function data(){
+            const name = document.getElementById("name").value
+            const age = document.getElementById("age").value
+
+            if(age >= 18){
+                alert(`Hello ${name}, You are eligible`)
+            }else{
+                alert(`Hello ${name}, You are not eligible`)
+            }
+        }
+
+    </script>
+
+</body>
+</html>
