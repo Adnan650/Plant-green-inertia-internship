@@ -1,0 +1,84 @@
+:root {
+  --ink: #1b2a41;
+  --paper: #ffffff;
+  --backdrop: #dfe7f1;
+  --line: #8a9ab3;
+  --accent: #0f6e5c;
+  --accent-dark: #0a5043;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: var(--backdrop);
+}
+
+/* The body is the form card */
+body {
+  width: min(100%, 380px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 36px 32px;
+  background: var(--paper);
+  color: var(--ink);
+  border-top: 10px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: 0 18px 40px rgba(27, 42, 65, 0.18);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Spacing comes from gap, so the line breaks aren't needed */
+br {
+  display: none;
+}
+
+h1 {
+  font-size: 1.7rem;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+button {
+  margin-top: 8px;
+  padding: 13px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--paper);
+  background: var(--accent);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
